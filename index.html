@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>המקום הנכון לבית ולקבלן | חומרי בניין בבית שמש</title>
+<meta name="description" content="המקום הנכון לבית ולקבלן – חנות חומרי בניין, אינסטלציה, חשמל, צבע וכלי עבודה ברב חנן 3, בית שמש. טלפון 02-5000365.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --orange:#F26A1B;
+    --orange-dark:#D4550C;
+    --ink:#111111;
+    --ink-2:#2B2B2B;
+    --muted:#6B6B6B;
+    --paper:#FFFFFF;
+    --sand:#F6F3EF;
+    --line:#E6E1DA;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Heebo",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* header */
+  header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand svg{width:44px;height:44px;flex:none}
+  .brand b{font-weight:900;font-size:1.15rem;line-height:1.1;display:block}
+  .brand small{font-size:.8rem;color:var(--muted)}
+  .call{display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px;white-space:nowrap}
+  .call:hover{background:var(--orange-dark)}
+
+  /* hero */
+  .hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;border-radius:50%;background:var(--orange);opacity:.14}
+  .hero .wrap{padding-top:72px;padding-bottom:80px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center;position:relative;z-index:1}
+  .tag{display:inline-block;background:rgba(242,106,27,.18);color:#FFB78C;font-weight:500;font-size:.9rem;padding:4px 12px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:900;line-height:1.1;margin-bottom:16px}
+  h1 span{color:var(--orange)}
+  .hero p{font-size:1.15rem;color:#D9D9D9;max-width:34ch;margin-bottom:28px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:1rem}
+  .btn-o{background:var(--orange);color:#fff}
+  .btn-o:hover{background:var(--orange-dark)}
+  .btn-g{border:1.5px solid rgba(255,255,255,.35);color:#fff}
+  .btn-g:hover{border-color:#fff}
+  .hero-logo{justify-self:center}
+  .hero-logo svg{width:min(260px,60vw);height:auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.4))}
+
+  /* sections */
+  section{padding:72px 0}
+  h2{font-size:clamp(1.6rem,3.5vw,2.2rem);font-weight:900;margin-bottom:8px}
+  .lead{color:var(--muted);margin-bottom:32px;font-size:1.05rem}
+
+  .depts{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+  .dept{background:var(--sand);border:1px solid var(--line);border-radius:14px;padding:18px 16px;font-weight:700;display:flex;align-items:center;gap:10px}
+  .dept i{width:10px;height:10px;border-radius:3px;background:var(--orange);flex:none}
+
+  .who{background:var(--sand)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
+  .card h3{font-size:1.2rem;font-weight:900;margin-bottom:8px}
+  .card p{color:var(--ink-2)}
+
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .info{background:var(--ink);color:#fff;border-radius:18px;padding:30px}
+  .info dl{display:grid;gap:18px}
+  .info dt{color:#FFB78C;font-size:.85rem;font-weight:500}
+  .info dd{font-size:1.2rem;font-weight:700}
+  .info dd a{text-decoration:none}
+  .info dd a:hover{color:var(--orange)}
+  .nav-card{border:1px solid var(--line);border-radius:18px;padding:30px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+  .nav-card .btn{justify-content:center}
+  .btn-d{background:var(--ink);color:#fff}
+  .btn-d:hover{background:#000}
+  .btn-l{border:1.5px solid var(--line);color:var(--ink)}
+  .btn-l:hover{border-color:var(--ink)}
+
+  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.92rem}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:760px){
+    .hero .wrap{grid-template-columns:1fr;padding-top:48px;padding-bottom:56px}
+    .hero-logo{order:-1;justify-self:start}
+    .hero-logo svg{width:110px}
+    .contact-grid{grid-template-columns:1fr}
+    .brand small{display:none}
+    section{padding:52px 0}
+  }
+</style>
+</head>
+<body>
+
+<!-- the store's logo: black circle, white hammer, orange roof -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo" viewBox="0 0 120 120">
+      <circle cx="60" cy="60" r="58" fill="#111"/>
+      <path d="M22 60 L60 26 L98 60" fill="none" stroke="#F26A1B" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="rotate(-38 60 72)">
+        <rect x="56" y="58" width="8" height="40" rx="3" fill="#fff"/>
+        <path d="M40 50 h34 a6 6 0 0 1 6 6 v4 a4 4 0 0 1 -4 4 h-36 a4 4 0 0 1 -4 -4 v-6 a4 4 0 0 1 4 -4z" fill="#fff"/>
+        <path d="M80 52 l10 -4 v14 l-10 -2z" fill="#fff"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#">
+      <svg><use href="#logo"/></svg>
+      <span><b>המקום הנכון</b><small>לבית ולקבלן</small></span>
+    </a>
+    <a class="call" href="tel:+97225000365">📞 02-5000365</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <span class="tag">חומרי בניין · בית שמש</span>
+      <h1>המקום הנכון<br><span>לבית ולקבלן</span></h1>
+      <p>חומרי בניין, אינסטלציה, חשמל, צבע וכלי עבודה – הכל במקום אחד, לקבלנים וללקוחות פרטיים.</p>
+      <div class="cta">
+        <a class="btn btn-o" href="tel:+97225000365">התקשרו אלינו</a>
+        <a class="btn btn-g" href="#contact">איך מגיעים</a>
+      </div>
+    </div>
+    <div class="hero-logo"><svg viewBox="0 0 120 120" role="img" aria-label="לוגו המקום הנכון"><use href="#logo"/></svg></div>
+  </div>
+</div>
+
+<section id="depts">
+  <div class="wrap">
+    <h2>המחלקות שלנו</h2>
+    <p class="lead">מגוון רחב של מוצרים לכל שלב בעבודה – מהיסודות ועד הגימור.</p>
+    <div class="depts">
+      <div class="dept"><i></i>חומרי בניין</div>
+      <div class="dept"><i></i>אינסטלציה</div>
+      <div class="dept"><i></i>חשמל</div>
+      <div class="dept"><i></i>תאורה</div>
+      <div class="dept"><i></i>צבע</div>
+      <div class="dept"><i></i>איטום</div>
+      <div class="dept"><i></i>גבס ופרופילים</div>
+      <div class="dept"><i></i>בנייה קלה</div>
+      <div class="dept"><i></i>פרופילי ברזל</div>
+      <div class="dept"><i></i>אבקות ודבקים</div>
+      <div class="dept"><i></i>פרזול וברגייה</div>
+      <div class="dept"><i></i>כלי עבודה</div>
+      <div class="dept"><i></i>רשתות, חבלים ושרשראות</div>
+      <div class="dept"><i></i>גינון ודשא סינטטי</div>
+      <div class="dept"><i></i>כלי בית וניקיון</div>
+      <div class="dept"><i></i>השכרת כלים</div>
+    </div>
+  </div>
+</section>
+
+<section class="who">
+  <div class="wrap">
+    <h2>לבית ולקבלן</h2>
+    <p class="lead">שירות שמתאים לכל לקוח.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>לקבלנים</h3>
+        <p>חשבון הקפה, הצעות מחיר מסודרות, תעודות משלוח ומשלוחים לאתר העבודה.</p>
+      </div>
+      <div class="card">
+        <h3>ללקוחות פרטיים</h3>
+        <p>ייעוץ מקצועי בחנות, כל מה שצריך לתיקון או לשיפוץ בבית, במחירים הוגנים.</p>
+      </div>
+      <div class="card">
+        <h3>השכרת כלים</h3>
+        <p>כלי עבודה להשכרה ליום או לכמה ימים – בלי לקנות כלי שצריך פעם אחת.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>צרו קשר</h2>
+    <p class="lead">נשמח לראות אתכם בחנות.</p>
+    <div class="contact-grid">
+      <div class="info">
+        <dl>
+          <div><dt>כתובת</dt><dd>רב חנן 3, בית שמש</dd></div>
+          <div><dt>טלפון</dt><dd><a href="tel:+97225000365">02-5000365</a></dd></div>
+          <div><dt>שם העסק</dt><dd>המקום הנכון לבית ולקבלן</dd></div>
+          <div><dt>מופעל על ידי</dt><dd>תהילה בי אם אן יזמות בע״מ · ח.פ. 516593787</dd></div>
+        </dl>
+      </div>
+      <div class="nav-card">
+        <a class="btn btn-d" href="https://waze.com/ul?q=%D7%A8%D7%91%20%D7%97%D7%A0%D7%9F%203%20%D7%91%D7%99%D7%AA%20%D7%A9%D7%9E%D7%A9&navigate=yes" target="_blank" rel="noopener">ניווט ב-Waze</a>
+        <a class="btn btn-l" href="https://www.google.com/maps/search/?api=1&query=%D7%A8%D7%91%20%D7%97%D7%A0%D7%9F%203%20%D7%91%D7%99%D7%AA%20%D7%A9%D7%9E%D7%A9" target="_blank" rel="noopener">פתיחה ב-Google Maps</a>
+        <a class="btn btn-l" href="tel:+97225000365">התקשרו: 02-5000365</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><strong>המקום הנכון לבית ולקבלן</strong> – מופעל על ידי <strong>תהילה בי אם אן יזמות בע״מ</strong> (ח.פ. 516593787)</span>
+    <span>רב חנן 3, בית שמש · 02-5000365 · <a href="privacy.html">מדיניות פרטיות</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
